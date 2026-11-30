@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="b0d00149-4bf6-4c45-b1fe-41c299c1a571" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Tema4/demoSpring1/src/main/java/org/iesch/ad/demoSpring1/DemoSpring1Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/Tema4/demoSpring1/src/main/java/org/iesch/ad/demoSpring1/DemoSpring1Application.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../moviles/Flutter/componentes/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/../moviles/Flutter/componentes/lib/main.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../moviles/Flutter/componentes/lib/presentation/screens/listview_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/../moviles/Flutter/componentes/lib/presentation/screens/listview_screen.dart" afterDir="false" />
-    </list>
+    <list default="true" id="b0d00149-4bf6-4c45-b1fe-41c299c1a571" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,10 +10,10 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3L3mkiQNhZWAcE8kdyBg6MTAVxw" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -33,7 +29,7 @@
     "dart.analysis.tool.window.visible": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/dam2/Desktop/Clase2/ad"
+    "last_opened_file_path": "C:/Users/andres/Desktop/Clase2/ad"
   }
 }]]></component>
   <component name="SharedIndexes">
