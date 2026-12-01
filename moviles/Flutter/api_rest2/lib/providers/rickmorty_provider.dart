@@ -1,0 +1,20 @@
+import 'package:api_rest2/model/Personaje.dart';
+import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
+
+class RickmortyProvider extends ChangeNotifier {
+  
+    final url = "rickandmortyapi.com";
+    List<Result> personajes = [];
+
+    Future<void> obtenerPersonajes() async {
+      final result = await http.get(Uri.https(url, "/api/character"));
+      final response = personajeResponseFromJson(result.body);
+      personajes.addAll(response.results);
+      notifyListeners();
+      
+      
+      
+    }
+
+}
