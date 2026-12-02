@@ -12,7 +12,6 @@ public class Servidor {
     static String variableDeCambio= "CAMBIO";
     static String variableDeParada= "CORTO";
     static String variableDeImagen = "IMAGEN";
-    static String variableDeImagenStop = "IMAGENSTOP";
     static String directorioDeTrabajo = "src/main/java/media";
 
     static boolean[] parada = {false};

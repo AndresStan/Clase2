@@ -14,7 +14,7 @@ class DetailScreen extends StatelessWidget {
         title: Text(personaje.name),
       ),
       body: Container(
-        alignment: .topCenter-****************,
+        alignment: .topCenter,
           child: Image.network(personaje.image),
       ),
     );
