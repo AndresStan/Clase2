@@ -51,10 +51,7 @@ public class Cliente {
                 socket.receive(packet);
                 System.out.println(new String(packet.getData()).trim());
 
-
             }
-
-
 
         } catch (IOException e) {
             throw new RuntimeException(e);

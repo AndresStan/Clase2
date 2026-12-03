@@ -1,4 +1,4 @@
-*++-import 'package:api_rest2/model/Personaje.dart';
+import 'package:api_rest2/model/Personaje.dart';
 import 'package:flutter/material.dart';
 
 class DetailScreen extends StatelessWidget {

@@ -32,6 +32,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     final rickAndMortyProvider = RickmortyProvider();
+    int pagina = 7;
     return Scaffold(
       appBar: AppBar(
         title: Text("Rick and Morty"),
@@ -39,10 +40,10 @@ class _HomeScreenState extends State<HomeScreen> {
         foregroundColor: Colors.white,
       ),
       body: FutureBuilder(
-        future: rickAndMortyProvider.obtenerPersonajes(), 
+        future: rickAndMortyProvider.obtenerPersonajes(pagina), 
         builder: (context, snapshot) {
           if (snapshot.hasError) {
-              return Center(child: Text("Se ha producido un error"),);
+              return Center(child: Text("Se ha producido un error " + snapshot.error.toString()),);
           }
           if (snapshot.connectionState == .waiting) {
             return Center(child: CircularProgressIndicator.adaptive(),);
