@@ -1,19 +1,20 @@
 package modelo;
 
-public class Libro {
+import java.io.Serializable;
+
+public class Libro implements Serializable {
 
     private String titulo;
     private String autor;
     private Double ano;
     private String categoria;
-    private Byte[] contenido;
 
-    public Libro(String titulo, String autor, Double ano, String categoria, Byte[] contenido) {
+
+    public Libro(String titulo, String autor, Double ano, String categoria) {
         this.titulo = titulo;
         this.autor = autor;
         this.ano = ano;
         this.categoria = categoria;
-        this.contenido = contenido;
     }
 
     public String getTitulo() {
@@ -48,11 +49,4 @@ public class Libro {
         this.categoria = categoria;
     }
 
-    public Byte[] getContenido() {
-        return contenido;
-    }
-
-    public void setContenido(Byte[] contenido) {
-        this.contenido = contenido;
-    }
 }

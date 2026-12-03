@@ -1,6 +1,9 @@
+import modelo.Libro;
+
 import java.io.*;
 import java.net.Socket;
 import java.net.UnknownHostException;
+import java.util.List;
 
 public class ServidorThread implements Runnable{
 
@@ -25,7 +28,7 @@ public class ServidorThread implements Runnable{
 
                 while (true){
 
-                    salida.println("(1) Listar Libros, (2) Consultar Libros");
+                    salida.println("(1) Listar Libros, (2) Consultar Libros, (3) salir");
                     salida.println(Servidor.variableDeCambio);
                     int caso;
 
@@ -38,10 +41,30 @@ public class ServidorThread implements Runnable{
 
                     switch (caso){
                         case 1:
+                            List<Libro> laLista = servidor.listarLibros();
+                            for (Libro l : laLista){
+                                salida.println(l.getTitulo());
+                            }
                             break;
                         case 2:
+                            salida.println("Indica el nombre del libro a buscar");
+                            salida.println(Servidor.variableDeCambio);
+
+                            Libro libro = servidor.buscarLibro(entrada.readLine());
+                            if (libro == null){
+                                salida.println("Libro no encontrado");
+                            } else {
+                                salida.println(Servidor.variableDeObjeto);
+                                salidaObj.writeObject(libro);
+                                salidaObj.flush();
+                            }
                             break;
+                        case 3:
+                            salida.println("Adios!");
+                            salida.println(Servidor.variableDeStop);
+                            return;
                         default:
+                            salida.println("Opcion invalida");
                             break;
                     }
                 }

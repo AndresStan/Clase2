@@ -34,7 +34,7 @@ public class Cliente {
                         } else {
                             if (Objects.equals(respuesta, variableDeObjeto)){
                                 Libro libro = (Libro) entradaObj.readObject();
-                                System.out.println(libro);
+                                System.out.println(libro.getTitulo() + " " + libro.getAutor() + " " + libro.getAno() +" "+ libro.getCategoria());
                             } else {
                                 System.out.println(respuesta);
                             }
