@@ -17,7 +17,7 @@ class Controller:
         ventana.boton2.clicked.connect(self.ant)
         ventana.boton3.clicked.connect(self.sig)
         ventana.boton4.clicked.connect(self.ult)
-
+        
 
         self.cargar_combobox()
         self.cargar_datos_db()
