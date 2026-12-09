@@ -12,24 +12,31 @@ class MainWindow(QMainWindow):
         fila4 = QHBoxLayout()
         fila5 = QHBoxLayout()
         fila6 = QHBoxLayout()
+        fila7 = QHBoxLayout()
 
         etiqueta1 = QLabel("Id:")
         etiqueta2 = QLabel("Nombre: ")
         etiqueta3 = QLabel("Precio: ")
         etiqueta4 = QLabel("Unidades: ")
         etiqueta5 = QLabel("Tipo")
+    
 
         self.campo1 = QLineEdit()
         self.campo2 = QLineEdit()
         self.campo3 = QLineEdit()
         self.campo4 = QLineEdit()
         self.campo5 = QComboBox()
+        
+        
 
         self.boton1 = QPushButton("<<")
         self.boton2 = QPushButton("<")
         self.boton3 = QPushButton(">")
-        self.boton4 = QPushButton(">>")      
-  
+        self.boton4 = QPushButton(">>")  
+        self.botonN = QPushButton("Insertar nuevo registro")    
+        self.botonG = QPushButton("Guardar nuevo registro")
+        self.botonG.setDisabled(True)
+        
 
         fila1.addWidget(etiqueta1)
         fila1.addWidget(self.campo1)
@@ -51,6 +58,8 @@ class MainWindow(QMainWindow):
         fila6.addWidget(self.boton2)
         fila6.addWidget(self.boton3)
         fila6.addWidget(self.boton4)
+        fila7.addWidget(self.botonN)
+        fila7.addWidget(self.botonG)
 
         contenedor.addLayout(fila1)
         contenedor.addLayout(fila2)
@@ -58,6 +67,11 @@ class MainWindow(QMainWindow):
         contenedor.addLayout(fila4)
         contenedor.addLayout(fila5)
         contenedor.addLayout(fila6)
+        contenedor.addLayout(fila7)
+
+        self.campo1.setDisabled(True)
+
+
 
         widget = QWidget()
         widget.setLayout(contenedor)

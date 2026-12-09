@@ -43,7 +43,7 @@ class ContadorMio extends StatelessWidget {
         Row(
           mainAxisAlignment: .spaceEvenly,
           children: [
-            ElevatedButton(onPressed: () {}, child: Text("ver")),
+            ElevatedButton(onPressed: () {}, child: Text("historial")),
             Image.asset("assets/basketball.png", height: 150, width: 150,),
             ElevatedButton(onPressed: () { context.read<Screenprovider>().cambiarTab(1); }, child: Text("Resultado")),
           ],

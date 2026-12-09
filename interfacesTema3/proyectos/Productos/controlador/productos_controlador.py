@@ -4,7 +4,7 @@ from modelo.productosdb import (
     obtener_marcas,
     obtener_productos
 )
-
+from PyQt6.QtCore import QLocale
 from PyQt6.QtWidgets import QMessageBox
 
 class Controller:
@@ -58,13 +58,13 @@ class Controller:
         resultado = obtener_productos()
         self.v.lineEdit.setText(str(resultado[self.contador][0]))
         self.v.lineEdit_2.setText(str(resultado[self.contador][1]))
-        self.v.lineEdit_3.setText(str(resultado[self.contador][2]))
-        self.v.lineEdit_4.setText(str(resultado[self.contador][3]))
+        self.v.lineEdit_3.setText(QLocale().toString((resultado[self.contador][2]),'f',2))
+        self.v.lineEdit_4.setText(QLocale().toString((resultado[self.contador][3])))
         
         #campos calculados
         importe = (resultado[0][2])*resultado[self.contador][3]
-        self.v.lineEdit_5.setText(str(importe))
-        self.v.lineEdit_6.setText(str(importe*1.21))
+        self.v.lineEdit_5.setText(QLocale().toString((importe),'f', 2))
+        self.v.lineEdit_6.setText(QLocale().toString((importe*1.21),'f',2))
         
         
         self.v.checkBox.setChecked(resultado[self.contador][6])
