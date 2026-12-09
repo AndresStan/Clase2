@@ -17,14 +17,14 @@ from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
     QPalette, QPixmap, QRadialGradient, QTransform)
 from PySide6.QtWidgets import (QApplication, QCheckBox, QComboBox, QHBoxLayout,
     QLabel, QLineEdit, QMainWindow, QMenuBar,
-    QRadioButton, QSizePolicy, QStatusBar, QVBoxLayout,
-    QWidget)
+    QPushButton, QRadioButton, QSizePolicy, QStatusBar,
+    QVBoxLayout, QWidget)
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
         if not MainWindow.objectName():
             MainWindow.setObjectName(u"MainWindow")
-        MainWindow.resize(716, 537)
+        MainWindow.resize(487, 436)
         self.centralwidget = QWidget(MainWindow)
         self.centralwidget.setObjectName(u"centralwidget")
         self.verticalLayout = QVBoxLayout(self.centralwidget)
@@ -189,10 +189,35 @@ class Ui_MainWindow(object):
 
         self.verticalLayout.addLayout(self.horizontalLayout_10)
 
+        self.horizontalLayout_11 = QHBoxLayout()
+        self.horizontalLayout_11.setObjectName(u"horizontalLayout_11")
+        self.pushButton = QPushButton(self.centralwidget)
+        self.pushButton.setObjectName(u"pushButton")
+
+        self.horizontalLayout_11.addWidget(self.pushButton)
+
+        self.pushButton_2 = QPushButton(self.centralwidget)
+        self.pushButton_2.setObjectName(u"pushButton_2")
+
+        self.horizontalLayout_11.addWidget(self.pushButton_2)
+
+        self.pushButton_3 = QPushButton(self.centralwidget)
+        self.pushButton_3.setObjectName(u"pushButton_3")
+
+        self.horizontalLayout_11.addWidget(self.pushButton_3)
+
+        self.pushButton_4 = QPushButton(self.centralwidget)
+        self.pushButton_4.setObjectName(u"pushButton_4")
+
+        self.horizontalLayout_11.addWidget(self.pushButton_4)
+
+
+        self.verticalLayout.addLayout(self.horizontalLayout_11)
+
         MainWindow.setCentralWidget(self.centralwidget)
         self.menubar = QMenuBar(MainWindow)
         self.menubar.setObjectName(u"menubar")
-        self.menubar.setGeometry(QRect(0, 0, 716, 33))
+        self.menubar.setGeometry(QRect(0, 0, 487, 33))
         MainWindow.setMenuBar(self.menubar)
         self.statusbar = QStatusBar(MainWindow)
         self.statusbar.setObjectName(u"statusbar")
@@ -211,13 +236,17 @@ class Ui_MainWindow(object):
         self.label_4.setText(QCoreApplication.translate("MainWindow", u"Ventas", None))
         self.label_5.setText(QCoreApplication.translate("MainWindow", u"Importe:", None))
         self.label_6.setText(QCoreApplication.translate("MainWindow", u"Importe con IVA:", None))
-        self.label_7.setText(QCoreApplication.translate("MainWindow", u"Categoria:", None))
-        self.label_8.setText(QCoreApplication.translate("MainWindow", u"Marca:", None))
+        self.label_7.setText(QCoreApplication.translate("MainWindow", u"Marca", None))
+        self.label_8.setText(QCoreApplication.translate("MainWindow", u"Categoria", None))
         self.label_9.setText(QCoreApplication.translate("MainWindow", u"Opciones:", None))
         self.checkBox.setText(QCoreApplication.translate("MainWindow", u"Wifi", None))
         self.checkBox_2.setText(QCoreApplication.translate("MainWindow", u"Bluetooth", None))
         self.label_10.setText(QCoreApplication.translate("MainWindow", u"Estado", None))
         self.radioButton.setText(QCoreApplication.translate("MainWindow", u"Nuevo", None))
         self.radioButton_2.setText(QCoreApplication.translate("MainWindow", u"Reacondicionado", None))
+        self.pushButton.setText(QCoreApplication.translate("MainWindow", u"<<", None))
+        self.pushButton_2.setText(QCoreApplication.translate("MainWindow", u"<", None))
+        self.pushButton_3.setText(QCoreApplication.translate("MainWindow", u">", None))
+        self.pushButton_4.setText(QCoreApplication.translate("MainWindow", u">>", None))
     # retranslateUi
 
