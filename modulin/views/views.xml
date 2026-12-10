@@ -1,0 +1,254 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+
+    <record model="ir.ui.view" id="modulin.list_paciente">
+      <field name="name">Pacientes</field>
+      <field name="model">modulin.paciente</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="Nombre"/>
+          <field name="Apellidos"/>
+          <field name="direccion"/>
+          <field name="poblacion"/>
+          <field name="provincia"/>
+          <field name="codigo_postal"/>
+          <field name="telefono"/>
+          <field name="fecha_nacimiento"/>
+        </list>
+      </field>
+    </record>
+
+    <!--Aqui para crear vista formulario-->
+    <record model="ir.ui.view" id="modulin.form_paciente">
+      <field name="name">Formulario Paciente</field>
+      <field name="model">modulin.paciente</field>
+      <field name="arch" type="xml">
+        <form>
+            <group>
+              <group string="Datos Personales">
+                <field name="Nombre"/>
+                <field name="Apellidos"/>
+                <field name="fecha_nacimiento"/>
+                <field name="telefono"/>
+              </group>
+              <group string="Dirección">
+                <field name="direccion"/>
+                <field name="codigo_postal"/>
+                <field name="poblacion"/>
+                <field name="provincia"/>
+              </group>
+            </group>
+        </form>
+      </field>
+    </record>
+
+
+    <!--kanban vista kanban (IMPORTANTE ANADIR KANBAN LUEGO ABAJO DONDE LIST,FORM,KANBAN)-->
+     <record model="ir.ui.view" id="modulin.kanban_medico">
+      <field name="name">Kanban Medicos</field>
+      <field name="model">modulin.medico</field>
+      <field name="arch" type="xml">
+        <kanban>
+          <field name="id"/>
+          <field name="Nombre"/>
+          <field name="Apellidos"/>
+          <field name="especialidad"/>
+          <field name="telefono"/>
+          <field name="numero_de_colegiado"/>
+          <field name="foto"/>
+          <templates>
+            <t t-name="card" class="flex-row">
+              <aside class="o_kanban_aside_full">
+                <field name="foto" widget="image" options="{'img_class': 'object-fit-cover w-100 h-100'}"/>
+              </aside>
+              <main class="ps-2">
+                <div class="fw-bold fs-5">
+                  <field name="Nombre"/> <field name="Apellidos"/>
+                </div>
+                <div class="text-muted">
+                  <field name="especialidad"/>
+                </div>
+                <div>
+                  <strong>Col.:</strong> <field name="numero_de_colegiado"/>
+                </div>
+                <div>
+                  <strong>Tel.:</strong> <field name="telefono"/>
+                </div>
+              </main>
+            </t>
+          </templates>
+        </kanban>
+      </field>
+    </record>
+
+    <!--vista graph-->
+        <record model="ir.ui.view" id="modulin.graph_medico">
+      <field name="name">Grafico Medicos</field>
+      <field name="model">modulin.medico</field>
+      <field name="arch" type="xml">
+        <graph string="Médicos por Especialidad" type="pie">
+          <field name="especialidad" type="row"/>
+        </graph>
+      </field>
+    </record>
+
+    <!--vista calendar-->
+    <record model="ir.ui.view" id="modulin.calendar_ingreso">
+      <field name="name">Calendario Ingresos</field>
+      <field name="model">modulin.ingreso</field>
+      <field name="arch" type="xml">
+        <calendar string="Calendario de Ingresos" 
+                  date_start="fecha_ingreso" 
+                  date_stop="fecha_ingreso" 
+                  color="habitacion" 
+                  mode="month">
+          <field name="habitacion"/>
+          <field name="cama"/>
+          <field name="sintomas"/>
+          <field name="activo"/>
+        </calendar>
+      </field>
+    </record>
+
+
+
+
+    <record model="ir.ui.view" id="modulin.list_medico">
+      <field name="name">Medicos</field>
+      <field name="model">modulin.medico</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="Nombre"/>
+          <field name="Apellidos"/>
+          <field name="telefono"/>
+          <field name="especialidad"/>
+          <field name="numero_de_colegiado"/>
+          <field name="foto" widget="image" class="oe_avatar"/>
+        </list>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="modulin.list_diagnostico">
+      <field name="name">Diagnosticos</field>
+      <field name="model">modulin.diagnostico</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="titulo"/>
+          <field name="Paciente"/>
+          <field name="Medico"/>
+          <field name="diagnostico"/>
+        </list>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="modulin.list_ingreso">
+      <field name="name">Ingresos</field>
+      <field name="model">modulin.ingreso</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="habitacion"/>
+          <field name="cama"/>
+          <field name="fecha_ingreso"/>
+          <field name="sintomas"/>
+          <field name="nombreCama"/>
+        </list>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="modulin.list_habitacion">
+      <field name="name">Habitaciones</field>
+      <field name="model">modulin.habitacion</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="Nombre"/>
+          <field name="camas"/>
+        </list>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="modulin.list_cama">
+      <field name="name">Camas</field>
+      <field name="model">modulin.cama</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="habitacion"/>
+          <field name="numero"/>
+          <field name="libre"/>
+        </list>
+      </field>
+    </record>
+
+    
+
+    <!-- actions opening views on models -->
+
+    <record model="ir.actions.act_window" id="modulin.action_window_diagnostico">
+      <field name="name">Diagnostico</field>
+      <field name="res_model">modulin.diagnostico</field>
+      <field name="view_mode">list,form</field>
+    </record>
+
+     <record model="ir.actions.act_window" id="modulin.action_window_paciente">
+      <field name="name">Paciente</field>
+      <field name="res_model">modulin.paciente</field>
+      <field name="view_mode">list,form</field>
+    </record>
+    
+     <record model="ir.actions.act_window" id="modulin.action_window_ingreso">
+      <field name="name">Ingreso</field>
+      <field name="res_model">modulin.ingreso</field>
+      <field name="view_mode">list,form,calendar</field>
+    </record>
+
+     <record model="ir.actions.act_window" id="modulin.action_window_medico">
+      <field name="name">Medico</field>
+      <field name="res_model">modulin.medico</field>
+      <field name="view_mode">list,form,kanban,graph</field>
+    </record>
+
+    <record model="ir.actions.act_window" id="modulin.action_window_habitacion">
+      <field name="name">Habitacion</field>
+      <field name="res_model">modulin.habitacion</field>
+      <field name="view_mode">list,form</field>
+    </record>
+
+    <record model="ir.actions.act_window" id="modulin.action_window_cama">
+      <field name="name">Cama</field>
+      <field name="res_model">modulin.cama</field>
+      <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="modulin.action_server">
+      <field name="name">modulin server</field>
+      <field name="model_id" ref="model_modulin_modulin"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+
+    <menuitem name="modulin" id="modulin.menu_root"/>
+
+    <!-- menu categories -->
+
+    <menuitem name="Paciente" id="modulin.menu_1" parent="modulin.menu_root" action="modulin.action_window_paciente"/>
+    <menuitem name="Medico" id="modulin.menu_2" parent="modulin.menu_root" action="modulin.action_window_medico"/>
+    <menuitem name="Ingreso" id="modulin.menu_3" parent="modulin.menu_root" action="modulin.action_window_ingreso"/>
+    <menuitem name="Diagnostico" id="modulin.menu_4" parent="modulin.menu_root" action="modulin.action_window_diagnostico"/>
+    <menuitem name="Habitacion" id="modulin.menu_5" parent="modulin.menu_root" action="modulin.action_window_habitacion"/>
+    <menuitem name="Cama" id="modulin.menu_6" parent="modulin.menu_root" action="modulin.action_window_cama"/>
+    
+  
+
+  </data>
+</odoo>

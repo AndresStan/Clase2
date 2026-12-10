@@ -1,0 +1,54 @@
+<odoo>
+    <data>
+        <record id="paciente_1" model="modulin.paciente">
+            <field name="Nombre">Lucía</field>
+            <field name="Apellidos">Martínez Górriz</field>
+            <field name="codigo_postal">44001</field>
+            <field name="direccion">Calle Joaquín Costa, 12</field>
+            <field name="poblacion">Teruel</field>
+            <field name="provincia">Teruel</field>
+            <field name="telefono">612345678</field>
+        </record>
+
+        <record id="paciente_2" model="modulin.paciente">
+            <field name="Nombre">Javier</field>
+            <field name="Apellidos">Sánchez Pérez</field>
+            <field name="codigo_postal">44002</field>
+            <field name="direccion">Avenida Sagunto, 45</field>
+            <field name="poblacion">Teruel</field>
+            <field name="provincia">Teruel</field>
+            <field name="telefono">623456789</field>
+        </record>
+
+        <record id="paciente_3" model="modulin.paciente">
+            <field name="Nombre">Elena</field>
+            <field name="Apellidos">Navarro Lozano</field>
+            <field name="codigo_postal">44600</field>
+            <field name="direccion">Avenida Aragón, 18</field>
+            <field name="poblacion">Alcañiz</field>
+            <field name="provincia">Teruel</field>
+            <field name="telefono">634567890</field>
+        </record>
+
+        <record id="paciente_4" model="modulin.paciente">
+            <field name="Nombre">Carlos</field>
+            <field name="Apellidos">Gómez Beltrán</field>
+            <field name="codigo_postal">44003</field>
+            <field name="direccion">Calle San Francisco, 8</field>
+            <field name="poblacion">Teruel</field>
+            <field name="provincia">Teruel</field>
+            <field name="telefono">645678901</field>
+        </record>
+
+        <record id="paciente_5" model="modulin.paciente">
+            <field name="Nombre">Marta</field>
+            <field name="Apellidos">Herrera Blasco</field>
+            <field name="codigo_postal">44500</field>
+            <field name="direccion">Calle Mayor, 24</field>
+            <field name="poblacion">Andorra</field>
+            <field name="provincia">Teruel</field>
+            <field name="telefono">656789012</field>
+        </record>
+
+    </data>
+</odoo>

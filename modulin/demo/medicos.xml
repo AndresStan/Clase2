@@ -1,0 +1,46 @@
+<odoo>
+    <data>
+
+         <record id="medico_1" model="modulin.medico">
+            <field name="Nombre">Antonio</field>
+            <field name="Apellidos">Rubio Tena</field>
+            <field name="telefono">661234567</field>
+            <field name="especialidad">Cardiología</field>
+            <field name="numero_de_colegiado">442801234</field>
+        </record>
+
+        <record id="medico_2" model="modulin.medico">
+            <field name="Nombre">Sofía</field>
+            <field name="Apellidos">Valero Ibáñez</field>
+            <field name="telefono">672345678</field>
+            <field name="especialidad">Pediatría</field>
+            <field name="numero_de_colegiado">442805678</field>
+        </record>
+
+        <record id="medico_3" model="modulin.medico">
+            <field name="Nombre">Miguel</field>
+            <field name="Apellidos">Castellote Sanz</field>
+            <field name="telefono">683456789</field>
+            <field name="especialidad">Traumatología</field>
+            <field name="numero_de_colegiado">442809012</field>
+        </record>
+
+        <record id="medico_4" model="modulin.medico">
+            <field name="Nombre">Carmen</field>
+            <field name="Apellidos">Domingo Vicente</field>
+            <field name="telefono">694567890</field>
+            <field name="especialidad">Dermatología</field>
+            <field name="numero_de_colegiado">442803456</field>
+        </record>
+
+        <record id="medico_5" model="modulin.medico">
+            <field name="Nombre">David</field>
+            <field name="Apellidos">Alonso Giménez</field>
+            <field name="telefono">605678901</field>
+            <field name="especialidad">Medicina General</field>
+            <field name="numero_de_colegiado">442807890</field>
+        </record>
+
+
+    </data>
+</odoo>
