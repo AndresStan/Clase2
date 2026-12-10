@@ -10,13 +10,14 @@ void main() => runApp(MultiProvider(providers: [
   )
 ], child: MyApp(),)
 );
-
+  
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Material App',
       home: Homescreen()
     );
