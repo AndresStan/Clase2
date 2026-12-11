@@ -20,6 +20,17 @@
       </field>
     </record>
 
+<!--
+    Esto es para que no se muestre dependiendo del campo, si no es boolean: invisible="estado not in ('confirmado', 'pagado')"> o <group invisible="estado != 'confirmado'">
+
+    <field name="mi_campo_booleano"/>
+
+    <group invisible="not mi_campo_booleano">
+         Los campos dentro de este grupo solo se verán si mi_campo_booleano es True 
+        <field name="otro_campo"/>
+    </group>
+-->
+
     <!--Aqui para crear vista formulario-->
     <record model="ir.ui.view" id="modulin.form_paciente">
       <field name="name">Formulario Paciente</field>
