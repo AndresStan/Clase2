@@ -15,6 +15,7 @@
           <field name="codigo_postal"/>
           <field name="telefono"/>
           <field name="fecha_nacimiento"/>
+          <field name="nacionalidad"/>
         </list>
       </field>
     </record>
@@ -37,6 +38,7 @@
                 <field name="codigo_postal"/>
                 <field name="poblacion"/>
                 <field name="provincia"/>
+                <field name="nacionalidad"/>
               </group>
             </group>
         </form>

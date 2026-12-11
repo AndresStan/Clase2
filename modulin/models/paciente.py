@@ -15,3 +15,13 @@ class Paciente(models.Model):
      telefono = fields.Char()
      fecha_nacimiento = fields.Date()
      
+     
+     def _get_default_country(self):
+          codigo = self.env.company.country_id.code
+          country = self.env['res.country'].search([('code', '=', codigo)], limit=1)
+          return country
+
+     nacionalidad = fields.Many2one('res.country', default=_get_default_country)
+
+     
+     
