@@ -25,3 +25,13 @@ def obtener_productos():
     cursor.execute(sql)
     resultado = cursor.fetchall()
     return resultado
+
+def insertar_registro(producto, precio, ventas, marca, categoria, wifi, bluetooth, estado):
+    con = conectar()
+    cursor = con.cursor()
+    sql = "INSERT INTO productos (producto, precio, ventas, marca, categoria, wifi, bluetooth, estado) VALUES (%s,%s,%s,%s,%s,%s,%s,%s)"
+    datos = (producto, precio, ventas, marca, categoria, wifi, bluetooth, estado)
+    cursor.execute(sql, datos)
+    # MUY IMPORTANTE, SI NO PONES ESTO NO SE GUARDA EN BBDD
+    con.commit()
+    print("Registro guardado")

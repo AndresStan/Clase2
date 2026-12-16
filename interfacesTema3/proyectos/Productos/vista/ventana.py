@@ -12,7 +12,7 @@ from PyQt6 import QtCore, QtGui, QtWidgets
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
         MainWindow.setObjectName("MainWindow")
-        MainWindow.resize(487, 436)
+        MainWindow.resize(506, 594)
         self.centralwidget = QtWidgets.QWidget(parent=MainWindow)
         self.centralwidget.setObjectName("centralwidget")
         self.verticalLayout = QtWidgets.QVBoxLayout(self.centralwidget)
@@ -78,6 +78,8 @@ class Ui_MainWindow(object):
         self.horizontalLayout_7.addWidget(self.label_7)
         self.comboBox = QtWidgets.QComboBox(parent=self.centralwidget)
         self.comboBox.setObjectName("comboBox")
+        
+        
         self.horizontalLayout_7.addWidget(self.comboBox)
         self.verticalLayout.addLayout(self.horizontalLayout_7)
         self.horizontalLayout_8 = QtWidgets.QHBoxLayout()
@@ -96,6 +98,7 @@ class Ui_MainWindow(object):
         self.horizontalLayout_9.addWidget(self.label_9)
         self.checkBox = QtWidgets.QCheckBox(parent=self.centralwidget)
         self.checkBox.setObjectName("checkBox")
+        
         self.horizontalLayout_9.addWidget(self.checkBox)
         self.checkBox_2 = QtWidgets.QCheckBox(parent=self.centralwidget)
         self.checkBox_2.setObjectName("checkBox_2")
@@ -108,15 +111,9 @@ class Ui_MainWindow(object):
         self.horizontalLayout_10.addWidget(self.label_10)
         self.radioButton = QtWidgets.QRadioButton(parent=self.centralwidget)
         self.radioButton.setObjectName("radioButton")
-        
-        
         self.horizontalLayout_10.addWidget(self.radioButton)
         self.radioButton_2 = QtWidgets.QRadioButton(parent=self.centralwidget)
         self.radioButton_2.setObjectName("radioButton_2")
-        
-        
-                                
-                
         self.horizontalLayout_10.addWidget(self.radioButton_2)
         self.verticalLayout.addLayout(self.horizontalLayout_10)
         self.horizontalLayout_11 = QtWidgets.QHBoxLayout()
@@ -132,21 +129,27 @@ class Ui_MainWindow(object):
         self.horizontalLayout_11.addWidget(self.pushButton_3)
         self.pushButton_4 = QtWidgets.QPushButton(parent=self.centralwidget)
         self.pushButton_4.setObjectName("pushButton_4")
-        
-        
         self.horizontalLayout_11.addWidget(self.pushButton_4)
         self.verticalLayout.addLayout(self.horizontalLayout_11)
+        self.horizontalLayout_12 = QtWidgets.QHBoxLayout()
+        self.horizontalLayout_12.setObjectName("horizontalLayout_12")
+        self.pushButton_5 = QtWidgets.QPushButton(parent=self.centralwidget)
+        self.pushButton_5.setObjectName("pushButton_5")
+        self.horizontalLayout_12.addWidget(self.pushButton_5)
+        self.pushButton_6 = QtWidgets.QPushButton(parent=self.centralwidget)
+        self.pushButton_6.setObjectName("pushButton_6")
+        
+
+        self.horizontalLayout_12.addWidget(self.pushButton_6)
+        self.verticalLayout.addLayout(self.horizontalLayout_12)
         MainWindow.setCentralWidget(self.centralwidget)
         self.menubar = QtWidgets.QMenuBar(parent=MainWindow)
-        self.menubar.setGeometry(QtCore.QRect(0, 0, 487, 33))
+        self.menubar.setGeometry(QtCore.QRect(0, 0, 506, 33))
         self.menubar.setObjectName("menubar")
         MainWindow.setMenuBar(self.menubar)
         self.statusbar = QtWidgets.QStatusBar(parent=MainWindow)
         self.statusbar.setObjectName("statusbar")
         MainWindow.setStatusBar(self.statusbar)
-        
-        
-        
 
         self.retranslateUi(MainWindow)
         QtCore.QMetaObject.connectSlotsByName(MainWindow)
@@ -172,3 +175,5 @@ class Ui_MainWindow(object):
         self.pushButton_2.setText(_translate("MainWindow", "<"))
         self.pushButton_3.setText(_translate("MainWindow", ">"))
         self.pushButton_4.setText(_translate("MainWindow", ">>"))
+        self.pushButton_5.setText(_translate("MainWindow", "Nuevo registro"))
+        self.pushButton_6.setText(_translate("MainWindow", "Agregar registro"))

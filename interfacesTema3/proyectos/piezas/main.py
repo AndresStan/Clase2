@@ -8,6 +8,7 @@ from controlador.piezas_controlador import Controller
 
 
 app = QApplication([])
+# andres para el locale
 QLocale.setDefault(QLocale(QLocale.Language.Spanish, QLocale.Country.Spain))
 ventana = MainWindow()
 controlador = Controller(ventana)

@@ -1,5 +1,7 @@
 import 'package:api_rest_2/model/personaje.dart';
+import 'package:api_rest_2/providers/rickmorty_provider.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
 class DetailScreen extends StatelessWidget {
 
@@ -30,20 +32,78 @@ class DetailScreen extends StatelessWidget {
                   fit: .cover,),
               ),
             ),
-            Padding(
-              padding: const EdgeInsets.all(8.0),
-              child: Container(
-                width: double.infinity,
-                child: Row(
-                  children: [
-                    Text("Status", style: TextStyle(fontSize: 25))
-                  ],
-                ),
+            Container(
+              padding: EdgeInsets.all(10),
+              height: size.height * 0.14,
+              width: double.infinity,
+              child: Row(
+                children: [
+                  cardData('Status', personaje.status.toString() =="Status.ALIVE" ? "ALIVE" : "DEAD" ),
+                  cardData('Specie', personaje.species.toString() ),
+                  cardData('Origin', personaje.origin!.name.toString() ),
+                ],
               ),
-            )
+            ),
+            Text('Episodios', style: TextStyle(fontSize: 17),),
+            ListaEpisodios(size: size, personaje: personaje)
           ],
         ),
       )
+    );
+  }
+  Expanded cardData(String titulo, String caracteristica) {
+    return Expanded(
+                  child: Card(
+                    child: Column(
+                      crossAxisAlignment: .center,
+                      mainAxisAlignment: .center,
+                      mainAxisSize: .max,
+                      children: [
+                        Text(titulo),
+                        Text( caracteristica, style: TextStyle(overflow: .ellipsis), )
+                      ],
+                    ),
+                  ),
+                );
+  }
+}
+
+
+class ListaEpisodios extends StatefulWidget {
+  const new({super.key, required this.size, required this.personaje});
+
+  final Size size;
+  final Personaje personaje;
+
+  @override
+  State<ListaEpisodios> createState() => _ListaEpisodiosState();
+}
+
+class _ListaEpisodiosState extends State<ListaEpisodios> {
+
+  @override
+  void initState() {
+    // Hago la llamada a la API usando provider
+    final rickMortyProvider = Provider.of<RickMortyProvider>(context, listen: false);
+    rickMortyProvider.obtenerEpisodios( widget.personaje );
+    super.initState();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final rickProvider = Provider.of<RickMortyProvider>(context);
+    return SizedBox(
+      height: widget.size.height * 0.35,
+      child: ListView.builder(
+        itemCount: rickProvider.episodios.length,
+        itemBuilder: (context, index) {
+          final episodio = rickProvider.episodios[index];
+          return ListTile(
+            leading: Text(episodio.episode!),
+            title: Text(episodio.name!),
+            trailing: Text(episodio.airDate!),
+          );
+        },),
     );
   }
 }

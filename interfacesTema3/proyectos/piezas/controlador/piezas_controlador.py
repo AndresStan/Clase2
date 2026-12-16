@@ -104,7 +104,7 @@ class Controller:
             msg.setText("Precio invalido")
             msg.exec()
             return
-    
+        
         if self.v.campo4.hasAcceptableInput():
             cantidad_mysql=int(self.v.campo4.text().replace(".",""))        
         else:
