@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_modulin_paciente,modulin.paciente,model_modulin_paciente,base.group_user,1,1,1,1
+access_modulin_medico,modulin.medico,model_modulin_medico,base.group_user,1,1,1,1
+access_modulin_diagnostico,modulin.diagnostico,model_modulin_diagnostico,base.group_user,1,1,1,1
+access_modulin_ingreso,modulin.ingreso,model_modulin_ingreso,base.group_user,1,1,1,1
+access_modulin_cama,modulin.cama,model_modulin_cama,base.group_user,1,1,1,1
+access_modulin_habitacion,modulin.habitacion,model_modulin_habitacion,base.group_user,1,1,1,1
+
