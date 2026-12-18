@@ -7,8 +7,8 @@ from vista.ventanaInscripccionCR import InscripccionMainWindow
 from controlador.controladorInscripccion import ControllerInscripccion
 from vista.ventanaClubCR import ClubesMainWindow
 from controlador.controladorClub import ControllerClub
-from vista.ventanaCorredoresCR import CarreraMainWindow
-from controlador.controladorCarrera import ControllerCarrera
+from vista.ventanaCorredoresCR import CorredorMainWindow
+from controlador.controladorCorredor import ControllerCorredor
 class ControllerPadre:
 
     def __init__(self, ventana):
@@ -32,8 +32,8 @@ class ControllerPadre:
         self.ventana.show()
         
     def abrir_ventana_corredores(self):
-        self.ventana = CarreraMainWindow()
-        self.v.controlador = ControllerCarrera(self.ventana)
+        self.ventana = CorredorMainWindow()
+        self.v.controlador = ControllerCorredor(self.ventana)
         self.ventana.show()    
         
     def abrir_ventana_inscripccion(self):

@@ -13,6 +13,7 @@ class MainWindow(QMainWindow):
         fila5 = QHBoxLayout()
         fila6 = QHBoxLayout()
         fila7 = QHBoxLayout()
+        fila8 = QHBoxLayout()
 
         etiqueta1 = QLabel("Id:")
         etiqueta2 = QLabel("Nombre: ")
@@ -35,7 +36,16 @@ class MainWindow(QMainWindow):
         self.boton4 = QPushButton(">>")  
         self.botonN = QPushButton("Insertar nuevo registro")    
         self.botonG = QPushButton("Guardar nuevo registro")
+        
+        
+        self.botonActu = QPushButton("Actualizar registro")
+        self.botonEliminar = QPushButton("Eliminar registro")
+        
         self.botonG.setDisabled(True)
+        
+        
+        
+        
         
 
         fila1.addWidget(etiqueta1)
@@ -60,6 +70,8 @@ class MainWindow(QMainWindow):
         fila6.addWidget(self.boton4)
         fila7.addWidget(self.botonN)
         fila7.addWidget(self.botonG)
+        fila8.addWidget(self.botonActu)
+        fila8.addWidget(self.botonEliminar)
 
         contenedor.addLayout(fila1)
         contenedor.addLayout(fila2)
@@ -68,7 +80,7 @@ class MainWindow(QMainWindow):
         contenedor.addLayout(fila5)
         contenedor.addLayout(fila6)
         contenedor.addLayout(fila7)
-
+        contenedor.addLayout(fila8)
         self.campo1.setDisabled(True)
 
 
