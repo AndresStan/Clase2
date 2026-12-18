@@ -34,6 +34,7 @@ class Ui_MainWindowInscripccion(object):
         spacerItem = QtWidgets.QSpacerItem(40, 20, QtWidgets.QSizePolicy.Policy.Expanding, QtWidgets.QSizePolicy.Policy.Minimum)
         self.horizontalLayout_3.addItem(spacerItem)
         self.comboBox = QtWidgets.QComboBox(parent=self.centralwidget)
+        
         self.comboBox.setObjectName("comboBox")
         self.horizontalLayout_3.addWidget(self.comboBox)
         self.verticalLayout.addLayout(self.horizontalLayout_3)

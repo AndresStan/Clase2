@@ -18,8 +18,7 @@ class ControllerCarrera:
     def __init__(self, ventana):
 
         self.v = ventana #dentro de def __init__ utilizo ventana. 
-        #Y creo self.v para poder acceder a esta misma ventana desde el resto de funciones
-            
+   
         #Y creo self.v para poder acceder a esta misma ventana desde el resto de funciones
         self.contador = 0;        
         self.longitud =len(obtener_carreras())-1
@@ -77,7 +76,7 @@ class ControllerCarrera:
         self.v.dateEdit.setDate(resultado[self.contador][3])
         self.v.lineEdit_4.setText(str(resultado[self.contador][4]))
 
-    
+
     def nuevoRegistro(self):
         self.v.lineEdit.setText("")
         self.v.lineEdit_2.setText("")
@@ -88,17 +87,16 @@ class ControllerCarrera:
         self.v.pushButton_6.setDisabled(False)
 
     def agregarRegistro(self):
-        
-    
+
         insertar_carrera(
-                        self.v.lineEdit.text(),
                         self.v.lineEdit_2.text(),
                         self.v.lineEdit_3.text(),
-                        self.v.lineEdit_4.text(),
-                        self.v.dateEdit.date()
-                    )
+                        self.v.dateEdit.date().toString("yyyy/MM/dd"),
+                        self.v.lineEdit_4.text()   
+        )
         
         self.longitud =len(obtener_carreras())-1
+        self.contador = self.longitud
         self.v.pushButton_6.setDisabled(True)
         self.cargar_datos_db()
 

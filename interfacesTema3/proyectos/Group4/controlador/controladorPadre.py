@@ -5,6 +5,10 @@ from vista.ventanaCarreraCR import CarreraMainWindow
 from controlador.controladorCarrera import ControllerCarrera
 from vista.ventanaInscripccionCR import InscripccionMainWindow
 from controlador.controladorInscripccion import ControllerInscripccion
+from vista.ventanaClubCR import ClubesMainWindow
+from controlador.controladorClub import ControllerClub
+from vista.ventanaCorredoresCR import CarreraMainWindow
+from controlador.controladorCarrera import ControllerCarrera
 class ControllerPadre:
 
     def __init__(self, ventana):
@@ -13,17 +17,30 @@ class ControllerPadre:
         #Y creo self.v para poder acceder a esta misma ventana desde el resto de funciones
         
         self.v.BotonCarreras.clicked.connect(self.abrir_ventana_carreras)
-        self.v.BotonInscripciones.clicked.connect(self.abrir_ventana_carreras)
-    
+        self.v.BotonInscripciones.clicked.connect(self.abrir_ventana_inscripccion)
+        self.v.BotonClubes.clicked.connect(self.abrir_ventana_clubes)
+        self.v.BotonCorredores.clicked.connect(self.abrir_ventana_corredores)
         
     def abrir_ventana_carreras(self):
         self.ventana = CarreraMainWindow()
         self.v.controlador = ControllerCarrera(self.ventana)
         self.ventana.show()
         
+    def abrir_ventana_clubes(self):
+        self.ventana = ClubesMainWindow()
+        self.v.controlador = ControllerClub(self.ventana)
+        self.ventana.show()
+        
+    def abrir_ventana_corredores(self):
+        self.ventana = CarreraMainWindow()
+        self.v.controlador = ControllerCarrera(self.ventana)
+        self.ventana.show()    
+        
     def abrir_ventana_inscripccion(self):
         self.ventana = InscripccionMainWindow()
-        self.v.controlador = ControllerCarrera(self.ventana)
+        self.v.controlador = ControllerInscripccion(self.ventana)
         self.ventana.show()
+        
+        
 
 
